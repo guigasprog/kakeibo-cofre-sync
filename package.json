@@ -1,0 +1,17 @@
+{
+  "name": "kakeibo-cofre-sync",
+  "version": "1.0.0",
+  "description": "Servidor de sincroniza\u00e7\u00e3o cego (s\u00f3 v\u00ea texto cifrado) para o Kakeibo Cofre",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/server.test.js && node test/backup.test.js && node test/import.test.js",
+    "backup": "node tools/backup.js snapshot",
+    "verify": "node tools/backup.js verify"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
